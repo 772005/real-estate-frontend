@@ -1,0 +1,97 @@
+.c-container {
+    justify-content: space-between;
+}
+
+.c-container>div {
+    flex: 1;
+}
+
+.c-right {
+    width: 100%;
+}
+
+.c-left {
+    gap: 0.5rem;
+}
+
+.contactModes {
+    margin-top: 2rem;
+    gap: 1rem;
+}
+
+.contactModes .row {
+    gap: 1.5rem;
+}
+
+.mode {
+    width: 16rem;
+    padding: 1rem;
+    border: 0.8px solid rgba(128, 128, 128, 0.143);
+    border-radius: 5px;
+    gap: 1rem;
+    transition: transform 250ms ease, box-shadow 250ms ease;
+}
+
+.mode .button {
+    width: 100%;
+    background: var(--lightBlue);
+    color: var(--blue);
+    font-size: 0.9rem;
+    font-weight: 600;
+    border: none;
+    padding: 0.6rem 0.75rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: transform 180ms ease, background 180ms ease, color 180ms ease;
+}
+
+.mode >:nth-child(1) {
+    width: 100%;
+    gap: 1.6rem;
+}
+
+.mode .detail .primaryText {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.mode:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: var(--shadow);
+}
+
+.mode .button:hover,
+.mode .button:focus {
+    background: var(--blue-gradient);
+    color: white;
+    transform: translateY(-2px) scale(1.02);
+    outline: none;
+}
+
+.mode .button:focus-visible {
+    box-shadow: 0 0 0 3px rgba(0,123,255,0.18);
+}
+
+@media (max-width : 1024px) {
+    
+    .c-container {
+        flex-direction: column;
+    }
+
+    .c-right {
+        justify-content: center;
+    }
+
+    .contactModes {
+        width: 100%;
+    }
+
+    .row {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .mode {
+        width: 100%;
+    }
+}
